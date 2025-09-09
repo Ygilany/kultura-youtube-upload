@@ -20,12 +20,12 @@ const youtubeLinks: string[] = [
   const page = await context.newPage();
 
   // Assumes you are already logged in. If not, login manually before running this script.
-  await page.goto('https://cech.mediaspace.kaltura.com');
+  await page.goto('https://accessibilityresources.mediaspace.kaltura.com');
   console.log('Please ensure you are logged in.');
   await page.waitForTimeout(10000); // Wait 10 seconds for manual login if needed
 
   for (const link of youtubeLinks) {
-    await page.goto('https://cech.mediaspace.kaltura.com/youtube/entry/add/type/YouTube');
+    await page.goto('accessibilityresources.mediaspace.kaltura.com/youtube/entry/add/type/YouTube');
     await page.fill('input[name="externalContentId"]', link);
     await page.click('#test_entry');
     await page.waitForSelector('#Entry-name');
