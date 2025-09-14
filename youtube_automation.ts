@@ -9,7 +9,7 @@ import { youtubeLinks, courseName } from './youtube-links';
   // Assumes you are already logged in. If not, login manually before running this script.
   await page.goto('https://accessibilityresources.mediaspace.kaltura.com');
   console.log('Please ensure you are logged in.');
-  await page.waitForTimeout(10000); // Wait 10 seconds for manual login if needed
+  await page.waitForTimeout(30000); // Wait 30 seconds for manual login if needed
 
   for (const link of youtubeLinks) {
     await page.goto('https://accessibilityresources.mediaspace.kaltura.com/youtube/entry/add/type/YouTube');
